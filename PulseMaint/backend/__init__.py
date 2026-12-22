@@ -1,0 +1,1 @@
+"""PulseMaint FastAPI backend package."""
